@@ -1,4 +1,4 @@
-This the initial stage of Socia development. On that stage we should construct a foundation for further development of the application, set up basic systems in deterministic, non-contradictory and extensible way for us to be able to iterate on it and apply new features seamlessly. This iteration has to support serialization from/to JSON and fulfil following requirements.
+This the initial stage of Socia development. On that stage we should construct a foundation for further development of the application, set up basic systems in deterministic, non-contradictory and extensible way for us to be able to iterate on it and apply new features seamlessly. This iteration has to support serialization from/to JSON and fulfill following requirements.
 
 Institutions and objects will be missing for this stage and appear later in the course of development due to them being strongly tied to some advanced topics that need to be first implemented in other systems.
 
@@ -9,7 +9,7 @@ _Environment requirements_:
 3. Environment should have some vegetation spread with density based on moist level.
 
 _Subject requirements_:
-1. Subjects should have characteristics(stats for short) that affect their behaviour and lifecycle. On this stage there should be two of them: Intelligence and Charisma.
+1. Subjects should have characteristics(stats for short) that affect their behaviour and life-cycle. On this stage there should be two of them: Intelligence and Charisma.
 2. Subjects should have a Health, Hunger and Thirst properties(props for short). Hunger and Thirst are restored when a subject eats and drinks.
 3. Subjects should be able to move and search for resources in the way that is both relatively reasonable and random to some degree(it may incline to smart or random side based on Intelligence stat of the subject).
-4. When subjects are close to each other, they should be able to ineract with each other(attack, ally, run, share resources) based on their stats. Charisma may make a subject give some resources to the subject with hight Charisma stat, subjects with high Intelligence may be resistent to high Charisma stat of other subject.
+4. When subjects are close to each other, they should be able to interact with each other(attack, ally, run, share resources) based on their stats. Charisma may make a subject give some resources to the subject with high Charisma stat, subjects with high Intelligence may be resistant to high Charisma stat of other subject.
