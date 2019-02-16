@@ -4,9 +4,9 @@ Institutions and objects will be missing for this stage and appear later in the 
 
 # Requirements for Iteration 0
 _Environment requirements_:
-1. Environment should have a heightmap that mimics (with acceptable level of inconsistency) real wold terrain height proportions.
+1. Environment should have a heightmap that mimics (with acceptable level of inconsistency) real world terrain height proportions.
 2. Environment should have water on the lowest parts of the terrain. The baseline of the water may be proportional to height differences of the terrain or configured from the settings. All water is considered fresh (drinkable) on this iteration.
-3. Environment should have some vegetation spread with density based on proximity to water.
+3. Environment should have some vegetation spread with density based on moist level.
 
 _Subject requirements_:
 1. Subjects should have characteristics(stats for short) that affect their behaviour and lifecycle. On this stage there should be two of them: Intelligence and Charisma.
